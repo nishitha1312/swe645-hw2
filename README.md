@@ -18,7 +18,6 @@ that automatically builds and deploys on every GitHub commit.
 ## Links
 - GitHub: https://github.com/nishitha1312/swe645-hw2
 - Docker Hub: https://hub.docker.com/r/nishitha1312/studentsurvey645
-- Jenkins: http://ec2-34-229-129-25.compute-1.amazonaws.com:8080
 
 ## Project Structure
 ```
