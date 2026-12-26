@@ -66,7 +66,6 @@ kubectl get pods -n studentsurvey645
 ```
 kubectl port-forward svc/studentsurvey-service 8080:8080 -n studentsurvey645
 ```
-Then open: http://localhost:8080/StudentSurvey/index.html
 
 ## Pod Resiliency Test
 ```
